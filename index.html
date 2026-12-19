@@ -1,0 +1,1019 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>黃兆臣｜一一空間製造所主理人</title>
+  <meta name="description" content="黃兆臣，原名黃一恭，一一空間製造所主理人。從騎樓研究、365合日旅所到老屋與商業空間，設計同時製造，讓空間成為一種溝通。">
+  <!-- 判定：A 個人品牌。判定行僅供交付與維護，不顯示於頁面。 -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700;900&family=Noto+Serif+TC:wght@600;700;900&display=swap" rel="stylesheet">
+  <style>
+    :root{
+      --paper:#f4eee4; --paper-2:#ebe0cf; --cream:#fffaf1; --ink:#211a14;
+      --muted:#67594b; --dark:#17120e; --dark-2:#241b14; --wood:#8a5a35;
+      --rust:#b5532c; --sage:#68755d; --line:#d8c8ae; --gold:#d5a15f;
+      --shadow:0 24px 60px rgba(45,29,16,.16); --radius:28px;
+    }
+    *{box-sizing:border-box}
+    html{scroll-behavior:smooth}
+    body{
+      margin:0; overflow-x:clip; background:var(--paper); color:var(--ink);
+      font-family:"Noto Sans TC","PingFang TC","Microsoft JhengHei",sans-serif;
+      font-size:22px; line-height:1.75; word-break:keep-all; line-break:strict;
+      overflow-wrap:break-word;
+    }
+    body::before{
+      content:""; position:fixed; inset:0; z-index:-1; pointer-events:none; opacity:.42;
+      background:
+        radial-gradient(circle at 8% 12%,rgba(213,161,95,.20),transparent 28rem),
+        radial-gradient(circle at 92% 36%,rgba(104,117,93,.16),transparent 30rem),
+        linear-gradient(rgba(138,90,53,.035) 1px,transparent 1px);
+      background-size:auto,auto,100% 72px;
+    }
+    img{display:block; max-width:100%}
+    a{color:inherit}
+    button{font:inherit}
+    .nw,.phrase{white-space:nowrap}
+    .container{width:min(1240px,calc(100% - 48px)); margin-inline:auto; min-width:0}
+    section{padding:112px 0; scroll-margin-top:92px}
+    .eyebrow{margin:0 0 14px; color:var(--rust); font-size:20px; font-weight:900; letter-spacing:.18em}
+    h1,h2,h3{font-family:"Noto Serif TC","Songti TC",serif; line-height:1.28; text-wrap:balance}
+    h2{margin:0 0 20px; font-size:clamp(40px,4.4vw,58px); letter-spacing:.02em}
+    h3{margin:0 0 12px; font-size:30px}
+    p{margin:0 0 18px; text-wrap:pretty}
+    .lead{max-width:880px; color:var(--muted); font-size:24px}
+    .section-head{max-width:920px; margin-bottom:48px; min-width:0}
+    .grid>*{min-width:0}
+    .rise{opacity:0; transform:translateY(28px); transition:opacity .8s ease,transform .8s cubic-bezier(.2,.7,.2,1)}
+    .rise.shown{opacity:1; transform:none}
+    figure{margin:0; min-width:0}
+    .img-shell{position:relative; overflow:hidden; background:linear-gradient(110deg,#ded2bd 8%,#f7efe0 18%,#ded2bd 33%); background-size:220% 100%; animation:shimmer 1.7s linear infinite}
+    .img-shell img{width:100%; height:100%; object-fit:cover; opacity:0; transition:opacity .65s ease,transform .8s ease}
+    .img-shell img.loaded{opacity:1}
+    @keyframes shimmer{to{background-position-x:-220%}}
+
+    .site-header{
+      position:fixed; z-index:50; top:0; left:0; right:0; height:76px;
+      background:rgba(23,18,14,.92); color:#fff7e9; backdrop-filter:blur(16px);
+      border-bottom:1px solid rgba(255,247,233,.16);
+    }
+    .header-inner{height:76px; display:flex; align-items:center; justify-content:space-between; gap:28px; min-width:0}
+    .logo{display:flex; align-items:center; gap:14px; min-width:0; text-decoration:none; font-weight:900; letter-spacing:.08em}
+    .logo-mark{display:grid; place-items:center; width:48px; height:48px; flex:0 0 48px; border:1px solid var(--gold); border-radius:50%; color:var(--gold); font-family:"Noto Serif TC",serif; font-size:22px}
+    .logo-text{min-width:0; white-space:nowrap}
+    .main-nav{display:flex; align-items:center; gap:26px; min-width:0}
+    .main-nav a{color:#fff7e9; font-size:20px; font-weight:700; text-decoration:none; white-space:nowrap}
+    .main-nav a:hover,.main-nav a:focus-visible{color:var(--gold)}
+    .menu-button{display:none; width:52px; height:52px; border:1px solid rgba(255,247,233,.42); border-radius:50%; background:transparent; color:#fff7e9; cursor:pointer; font-size:24px}
+
+    .hero{position:relative; overflow:hidden; padding:150px 0 96px; background:var(--dark); color:#fff7e9}
+    .hero::after{content:""; position:absolute; width:760px; height:760px; right:-280px; top:-340px; border:1px solid rgba(213,161,95,.28); border-radius:50%; box-shadow:0 0 0 90px rgba(213,161,95,.035),0 0 0 190px rgba(213,161,95,.025)}
+    #arcadeCanvas{position:absolute; inset:0; width:100%; height:100%; opacity:.48; pointer-events:none}
+    .hero-grid{position:relative; z-index:1; display:grid; grid-template-columns:minmax(0,1.02fr) minmax(0,.98fr); gap:64px; align-items:center}
+    .hero-copy{min-width:0}
+    .hero-kicker{display:inline-flex; align-items:center; gap:12px; margin-bottom:24px; color:var(--gold); font-size:20px; font-weight:900; letter-spacing:.16em}
+    .hero-kicker::before{content:""; width:44px; height:1px; background:var(--gold)}
+    .hero h1{margin:0 0 18px; font-size:clamp(68px,8vw,118px); line-height:1.08; letter-spacing:.06em}
+    .hero-name-note{color:#e8d8bd; font-size:24px; font-weight:700}
+    .hero-slogan{max-width:680px; margin:30px 0 0; font-family:"Noto Serif TC",serif; font-size:clamp(32px,3.4vw,46px); font-weight:700; line-height:1.5}
+    .hero-copy .lead{color:#d9cbb4; margin-top:24px}
+    .hero-actions{display:flex; flex-wrap:wrap; gap:16px; margin-top:36px; min-width:0}
+    .btn{display:inline-flex; align-items:center; justify-content:center; min-height:58px; padding:12px 26px; border:1px solid transparent; border-radius:999px; font-size:20px; font-weight:900; line-height:1.35; text-decoration:none; transition:transform .25s ease,background .25s ease,color .25s ease}
+    .btn:hover,.btn:focus-visible{transform:translateY(-3px)}
+    .btn-primary{background:var(--rust); color:#fff}
+    .btn-ghost{border-color:rgba(255,247,233,.45); color:#fff7e9; background:rgba(255,255,255,.04)}
+    .btn-dark{background:var(--ink); color:#fff7e9}
+    .btn-light{background:var(--cream); color:var(--ink)}
+    .equation{margin-top:42px; padding:24px; border:1px solid rgba(255,247,233,.22); border-radius:22px; background:rgba(255,250,241,.07); min-width:0}
+    .equation-row{display:flex; flex-wrap:wrap; align-items:center; gap:12px; min-width:0}
+    .equation button{min-width:58px; min-height:52px; border:1px solid rgba(213,161,95,.55); border-radius:999px; background:transparent; color:#fff7e9; cursor:pointer; font-size:24px; font-weight:900}
+    .equation button[aria-pressed="true"]{background:var(--gold); color:var(--ink)}
+    .equation-output{margin:16px 0 0; color:#eadfc9; font-size:21px}
+    .hero-visual{position:relative; min-width:0; padding-bottom:54px}
+    .hero-main{aspect-ratio:4/3; border-radius:220px 28px 28px 28px; box-shadow:var(--shadow)}
+    .hero-main img{transform:scale(1.02)}
+    .hero-visual:hover .hero-main img{transform:scale(1.07)}
+    /* 本人照位置：以教練確認的本人合照為底 AI 重繪半身正式照；原合照另放在學經歷區。 */
+    .portrait-slot{position:absolute; left:-34px; bottom:0; width:min(42%,300px); aspect-ratio:4/5; border:10px solid var(--paper); border-radius:150px 24px 24px 24px; box-shadow:var(--shadow); background:var(--paper-2)}
+    .hero-caption{position:absolute; right:22px; bottom:76px; max-width:calc(100% - 44px); padding:10px 16px; border-radius:999px; background:rgba(23,18,14,.78); color:#fff7e9; font-size:20px; font-weight:700}
+    .hero-word{position:absolute; right:-8px; top:-58px; color:transparent; -webkit-text-stroke:1px rgba(213,161,95,.34); font-family:"Noto Serif TC",serif; font-size:clamp(72px,9vw,132px); font-weight:900; line-height:1; letter-spacing:.08em; pointer-events:none}
+
+    .marquee{overflow:hidden; background:var(--rust); color:#fff7e9; border-block:1px solid rgba(255,247,233,.28)}
+    .marquee-track{display:flex; width:max-content; animation:marquee 34s linear infinite}
+    .marquee:hover .marquee-track{animation-play-state:paused}
+    .marquee span{display:inline-flex; align-items:center; gap:28px; padding:16px 14px; font-family:"Noto Serif TC",serif; font-size:24px; font-weight:700; white-space:nowrap}
+    .marquee span::after{content:"一"; color:#ffd9a8; font-size:20px}
+    @keyframes marquee{to{transform:translateX(-50%)}}
+
+    .numbers{background:linear-gradient(180deg,var(--paper),#efe4d2)}
+    .number-grid{display:grid; grid-template-columns:repeat(4,minmax(0,1fr)); gap:22px}
+    .number-card{position:relative; overflow:hidden; min-height:250px; padding:30px; border:1px solid var(--line); border-radius:var(--radius); background:rgba(255,250,241,.82); box-shadow:0 18px 42px rgba(45,29,16,.08)}
+    .number-card::before{content:""; position:absolute; width:150px; height:150px; right:-70px; top:-80px; border:1px solid rgba(181,83,44,.30); border-radius:50%}
+    .number-value{position:relative; color:var(--rust); font-family:"Noto Serif TC",serif; font-size:clamp(52px,5vw,72px); font-weight:900; line-height:1.1}
+    .number-label{position:relative; margin-top:14px; font-size:23px; font-weight:900; line-height:1.5}
+    .number-card p{position:relative; margin:10px 0 0; color:var(--muted); font-size:20px}
+
+    .about-grid{display:grid; grid-template-columns:minmax(0,.92fr) minmax(0,1.08fr); gap:58px; align-items:start}
+    .about-side{position:sticky; top:112px; min-width:0}
+    .about-photo{position:relative; aspect-ratio:4/3; border-radius:180px 28px 28px 28px; box-shadow:var(--shadow)}
+    .about-photo figcaption{position:absolute; left:20px; bottom:20px; padding:10px 16px; border-radius:999px; background:rgba(23,18,14,.78); color:#fff7e9; font-size:20px; font-weight:700}
+    .credential-list{display:grid; gap:18px; min-width:0}
+    .credential{padding:28px; border-left:5px solid var(--rust); border-radius:0 24px 24px 0; background:var(--cream); box-shadow:0 16px 38px rgba(45,29,16,.08); min-width:0}
+    .credential .meta{margin-bottom:8px; color:var(--rust); font-size:20px; font-weight:900; letter-spacing:.08em}
+    .credential p{color:var(--muted)}
+    .credential p:last-child{margin-bottom:0}
+    .quote{margin-top:28px; padding:32px; border-radius:var(--radius); background:var(--sage); color:#fffaf1}
+    .quote p{font-family:"Noto Serif TC",serif; font-size:28px; font-weight:700; line-height:1.65}
+    .quote cite{font-size:20px; font-style:normal; font-weight:700}
+    .about-duo{position:relative; aspect-ratio:3/2; margin-top:24px; border-radius:28px; box-shadow:var(--shadow)}
+    .about-duo figcaption{position:absolute; left:20px; bottom:20px; max-width:calc(100% - 40px); padding:10px 16px; border-radius:999px; background:rgba(23,18,14,.82); color:#fff7e9; font-size:20px; font-weight:700}
+
+    .dark-section{background:var(--dark); color:#fff7e9}
+    .dark-section .lead{color:#d9cbb4}
+    .expertise-grid{display:grid; grid-template-columns:repeat(4,minmax(0,1fr)); gap:22px}
+    .expertise-card{position:relative; overflow:hidden; border-radius:var(--radius); background:#fffaf1; color:#211a14; box-shadow:0 22px 48px rgba(0,0,0,.24); min-width:0}
+    .expertise-card::after{content:""; position:absolute; inset:0; pointer-events:none; background:radial-gradient(320px circle at var(--mx,50%) var(--my,20%),rgba(213,161,95,.24),transparent 62%); opacity:0; transition:opacity .3s ease}
+    .expertise-card:hover::after,.expertise-card:focus-within::after{opacity:1}
+    .expertise-card .img-shell{aspect-ratio:4/3}
+    .expertise-card:hover img{transform:scale(1.06)}
+    .card-body{position:relative; z-index:1; padding:26px; color:#211a14; min-width:0}
+    .card-body h3{color:#211a14}
+    .card-body p{color:#5f5042; font-size:21px}
+    .card-body p:last-child{margin-bottom:0}
+    .tag{display:inline-flex; margin-bottom:14px; padding:5px 13px; border-radius:999px; background:#f0dfc6; color:#7a3d20; font-size:20px; font-weight:900; line-height:1.45}
+
+    .timeline{position:relative; display:grid; gap:34px}
+    .timeline::before{content:""; position:absolute; top:12px; bottom:12px; left:50%; width:1px; background:linear-gradient(var(--rust),var(--gold),var(--sage))}
+    .timeline-item{position:relative; display:grid; grid-template-columns:minmax(0,1fr) minmax(0,1fr); gap:72px; align-items:center; min-width:0}
+    .timeline-item::before{content:""; position:absolute; z-index:2; left:50%; top:50%; width:22px; height:22px; border:5px solid var(--paper); border-radius:50%; background:var(--rust); transform:translate(-50%,-50%); box-shadow:0 0 0 1px var(--rust)}
+    .timeline-item:nth-child(even) .timeline-media{order:2}
+    .timeline-item:nth-child(even) .timeline-copy{order:1; text-align:right}
+    .timeline-media{aspect-ratio:4/3; border-radius:150px 26px 26px 26px; box-shadow:var(--shadow)}
+    .timeline-item:nth-child(even) .timeline-media{border-radius:26px 150px 26px 26px}
+    .timeline-media figcaption{position:absolute; left:18px; bottom:18px; padding:8px 14px; border-radius:999px; background:rgba(23,18,14,.78); color:#fff7e9; font-size:20px; font-weight:700}
+    .timeline-copy{min-width:0; padding:34px; border:1px solid var(--line); border-radius:var(--radius); background:rgba(255,250,241,.86)}
+    .timeline-date{color:var(--rust); font-family:"Noto Serif TC",serif; font-size:34px; font-weight:900; line-height:1.3}
+    .timeline-copy p{color:var(--muted)}
+    .timeline-copy p:last-child{margin-bottom:0}
+
+    .media-section{background:linear-gradient(180deg,#efe4d2,var(--paper))}
+    .media-grid{display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:24px}
+    .media-card{overflow:hidden; border:1px solid var(--line); border-radius:var(--radius); background:var(--cream); box-shadow:0 18px 42px rgba(45,29,16,.09); min-width:0}
+    .media-card .img-shell{aspect-ratio:4/3}
+    .media-card:hover img{transform:scale(1.06)}
+    .media-meta{display:flex; flex-wrap:wrap; gap:10px 16px; margin-bottom:12px; color:var(--rust); font-size:20px; font-weight:900}
+    .text-link{display:inline-flex; align-items:center; gap:8px; margin-top:8px; color:var(--rust); font-size:20px; font-weight:900; text-decoration:none}
+    .text-link::after{content:"↗"; transition:transform .25s ease}
+    .text-link:hover::after,.text-link:focus-visible::after{transform:translate(3px,-3px)}
+
+    .works-tools{display:flex; flex-wrap:wrap; align-items:center; justify-content:space-between; gap:20px; margin-bottom:34px; min-width:0}
+    .filter-group{display:flex; flex-wrap:wrap; gap:12px; min-width:0}
+    .filter-button{min-height:52px; padding:9px 20px; border:1px solid var(--wood); border-radius:999px; background:transparent; color:var(--ink); cursor:pointer; font-size:20px; font-weight:900}
+    .filter-button[aria-pressed="true"]{background:var(--ink); color:#fff7e9}
+    .works-count{color:var(--muted); font-size:20px; font-weight:700}
+    .works-grid{display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:24px; align-items:start}
+    .work-card{overflow:hidden; border-radius:var(--radius); background:var(--cream); box-shadow:0 18px 42px rgba(45,29,16,.10); min-width:0}
+    .work-card[hidden]{display:none}
+    .work-card .img-shell{aspect-ratio:4/3}
+    .work-card:hover img{transform:scale(1.07)}
+    .work-card .card-body{padding:24px}
+    .work-card p{font-size:20px}
+
+    .contact{background:var(--dark-2); color:#fff7e9}
+    .contact-grid{display:grid; grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr); gap:58px; align-items:center}
+    .contact-photo{aspect-ratio:4/3; border-radius:180px 28px 28px 28px; box-shadow:var(--shadow)}
+    .contact .lead{color:#d9cbb4}
+    .contact-list{display:grid; gap:16px; margin-top:34px; min-width:0}
+    .contact-link{display:flex; align-items:center; justify-content:space-between; gap:20px; padding:22px 24px; border-radius:22px; background:#fffaf1; color:#211a14; text-decoration:none; min-width:0}
+    .contact-link strong{color:#211a14; font-size:21px; line-height:1.45; min-width:0}
+    .contact-link span{color:#7a3d20; font-size:20px; font-weight:900; white-space:nowrap}
+    .contact-link .email{overflow-wrap:anywhere; word-break:break-all}
+    .pulse-button{position:relative; margin-top:30px; box-shadow:0 0 0 0 rgba(181,83,44,.48); animation:pulse 2.4s infinite}
+    @keyframes pulse{70%{box-shadow:0 0 0 18px rgba(181,83,44,0)}100%{box-shadow:0 0 0 0 rgba(181,83,44,0)}}
+
+    .site-footer{padding:54px 0 64px; background:#100c09; color:#e9dcc6; text-align:center}
+    .site-footer p{margin:0 0 10px; font-size:20px; line-height:1.65}
+    .site-footer a{color:#fff7e9; font-weight:800; text-decoration:underline; text-underline-offset:5px}
+
+    .dot-nav{position:fixed; z-index:45; right:22px; top:50%; display:grid; gap:14px; transform:translateY(-50%)}
+    .dot-nav a{position:relative; width:14px; height:14px; border:2px solid rgba(138,90,53,.72); border-radius:50%; background:rgba(255,250,241,.78); transition:transform .25s ease,background .25s ease}
+    .dot-nav a.active{background:var(--rust); transform:scale(1.35)}
+    .dot-nav a::after{content:attr(data-label); position:absolute; right:26px; top:50%; padding:5px 12px; border-radius:999px; background:var(--ink); color:#fff7e9; font-size:20px; font-weight:700; line-height:1.4; white-space:nowrap; opacity:0; pointer-events:none; transform:translate(8px,-50%); transition:opacity .25s ease,transform .25s ease}
+    .dot-nav a:hover::after,.dot-nav a:focus-visible::after{opacity:1; transform:translate(0,-50%)}
+    .back-top{position:fixed; z-index:45; right:22px; bottom:24px; width:58px; height:58px; border:1px solid rgba(255,247,233,.35); border-radius:50%; background:var(--rust); color:#fff; cursor:pointer; font-size:26px; box-shadow:var(--shadow); opacity:0; pointer-events:none; transform:translateY(12px); transition:opacity .3s ease,transform .3s ease}
+    .back-top.visible{opacity:1; pointer-events:auto; transform:none}
+
+    @media (max-width:1100px){
+      .expertise-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+      .works-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+    }
+    @media (max-width:900px){
+      section{padding:82px 0}
+      .container{width:min(100% - 36px,1240px)}
+      .main-nav{position:absolute; top:76px; left:18px; right:18px; display:none; flex-direction:column; align-items:stretch; gap:0; padding:14px; border:1px solid rgba(255,247,233,.18); border-radius:22px; background:rgba(23,18,14,.97); box-shadow:var(--shadow)}
+      .main-nav.open{display:flex}
+      .main-nav a{padding:13px 16px; border-radius:14px}
+      .main-nav a:hover,.main-nav a:focus-visible{background:rgba(255,250,241,.08)}
+      .menu-button{display:grid; place-items:center}
+      .hero{padding-top:124px}
+      .hero-grid,.about-grid,.contact-grid{grid-template-columns:minmax(0,1fr); gap:46px}
+      .hero-visual{max-width:760px}
+      .portrait-slot{left:18px}
+      .number-grid{grid-template-columns:minmax(0,1fr)}
+      .number-card{min-height:0}
+      .about-side{position:relative; top:auto}
+      .expertise-grid,.media-grid,.works-grid{grid-template-columns:minmax(0,1fr)}
+      .timeline::before{left:11px}
+      .timeline-item{grid-template-columns:minmax(0,1fr); gap:24px; padding-left:38px}
+      .timeline-item::before{left:11px; top:42px}
+      .timeline-item:nth-child(even) .timeline-media{order:0}
+      .timeline-item:nth-child(even) .timeline-copy{order:1; text-align:left}
+      .dot-nav{display:none}
+    }
+    @media (max-width:560px){
+      body{font-size:21px}
+      .container{width:calc(100% - 32px)}
+      section{padding:72px 0}
+      h2{font-size:38px}
+      .logo-text{font-size:20px}
+      .hero h1{font-size:64px}
+      .hero-slogan{font-size:32px}
+      .hero-actions{display:grid}
+      .btn{width:100%}
+      .hero-main{border-radius:120px 24px 24px 24px}
+      .portrait-slot{width:46%; border-width:7px; border-radius:100px 20px 20px 20px}
+      .hero-caption{right:14px; bottom:66px}
+      .equation{padding:20px}
+      .credential,.timeline-copy,.card-body{padding:24px}
+      .quote{padding:26px}
+      .quote p{font-size:25px}
+      .contact-link{align-items:flex-start; flex-direction:column; gap:6px}
+      .back-top{right:16px; bottom:18px}
+    }
+    @media (prefers-reduced-motion:reduce){
+      html{scroll-behavior:auto}
+      *,*::before,*::after{animation-duration:.01ms!important; animation-iteration-count:1!important; transition-duration:.01ms!important}
+      .rise{opacity:1; transform:none}
+      .marquee-track{animation:none; transform:none}
+    }
+  </style>
+  <noscript><style>.rise{opacity:1;transform:none}.img-shell img{opacity:1}</style></noscript>
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="logo" href="#top" aria-label="黃兆臣個人品牌頁，回到頁首">
+        <span class="logo-mark" aria-hidden="true">一一</span>
+        <span class="logo-text"><span class="nw">黃兆臣</span>・<span class="nw">一一空間製造所</span></span>
+      </a>
+      <button class="menu-button" id="menuButton" type="button" aria-label="開啟選單" aria-expanded="false" aria-controls="mainNav">☰</button>
+      <nav class="main-nav" id="mainNav" aria-label="主要導覽">
+        <a href="#about">學經歷</a>
+        <a href="#expertise">專長</a>
+        <a href="#story">生活事蹟</a>
+        <a href="#media">媒體牆</a>
+        <a href="#works">作品牆</a>
+        <a href="#contact">聯絡</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="top">
+    <section class="hero" aria-labelledby="heroTitle">
+      <canvas id="arcadeCanvas" aria-hidden="true"></canvas>
+      <div class="container hero-grid">
+        <div class="hero-copy rise">
+          <p class="hero-kicker"><span class="nw">一一空間製造所</span>主理人</p>
+          <h1 id="heroTitle"><span class="nw">黃兆臣</span></h1>
+          <p class="hero-name-note">原名<span class="nw">黃一恭</span>，活躍於<span class="nw">臺南</span>的空間與建築設計師</p>
+          <p class="hero-slogan">設計同時製造，讓空間成為一種溝通。</p>
+          <p class="lead">從<span class="nw">騎樓</span>研究、<span class="nw">365合日旅所</span>到老屋、住宅與餐飲商業空間，<span class="nw">黃兆臣</span>把人的關係、地方記憶與親手製造，收進每一個被使用的場域。</p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="#works">看代表作品</a>
+            <a class="btn btn-ghost" href="tel:+886901494444">撥打 0901-494-444</a>
+          </div>
+          <div class="equation" aria-label="一一的關係互動">
+            <div class="equation-row">
+              <strong>一</strong>
+              <button type="button" data-equation="plus" aria-pressed="true">＋</button>
+              <button type="button" data-equation="multiply" aria-pressed="false">×</button>
+              <button type="button" data-equation="equal" aria-pressed="false">＝</button>
+              <strong>一</strong>
+            </div>
+            <p class="equation-output" id="equationOutput">一加一，是人與人、舊與新彼此靠近，空間開始說話。</p>
+          </div>
+        </div>
+
+        <div class="hero-visual rise">
+          <div class="hero-word" aria-hidden="true">一一</div>
+          <figure class="hero-main img-shell">
+            <img src="images/glass.webp" alt="玻璃屋空間，黑色樓梯、玻璃與水泥牆形成俐落光影" width="1000" height="667" fetchpriority="high">
+          </figure>
+          <!-- 本人半身正式照（AI 重繪，保留本人臉型、眼鏡與山羊鬍） -->
+          <figure class="portrait-slot img-shell">
+            <img src="images/huang-zhaochen-portrait.webp" alt="黃兆臣半身正式照，戴眼鏡、留山羊鬍，穿深灰西裝外套" width="800" height="1000">
+          </figure>
+          <figcaption class="hero-caption">玻璃屋・光影與結構</figcaption>
+        </div>
+      </div>
+    </section>
+
+    <div class="marquee" data-no-nw aria-label="代表作品名稱">
+      <div class="marquee-track">
+        <span>玻璃屋</span><span>365合日旅所</span><span>山記魚仔店</span><span>PINOCO TEA ROOM &amp; BAR</span><span>小北家灶咖 ZAOKA</span><span>壹井 bar</span><span>strike studio</span><span>桂蘭</span><span>肉慾熊</span>
+        <span aria-hidden="true">玻璃屋</span><span aria-hidden="true">365合日旅所</span><span aria-hidden="true">山記魚仔店</span><span aria-hidden="true">PINOCO TEA ROOM &amp; BAR</span><span aria-hidden="true">小北家灶咖 ZAOKA</span><span aria-hidden="true">壹井 bar</span><span aria-hidden="true">strike studio</span><span aria-hidden="true">桂蘭</span><span aria-hidden="true">肉慾熊</span>
+      </div>
+    </div>
+
+    <section class="numbers" id="numbers" aria-labelledby="numbersTitle">
+      <div class="container">
+        <div class="section-head rise">
+          <p class="eyebrow">重點數字</p>
+          <h2 id="numbersTitle">研究、開店與製造，<br>落在同一條路上</h2>
+          <p class="lead">數字不多，卻把他的起點說得很清楚：先研究人怎麼使用<span class="nw">騎樓</span>與街屋，再親手把老房子做成旅人停留、城市對話的場所。</p>
+        </div>
+        <div class="number-grid grid">
+          <article class="number-card rise">
+            <div class="number-value"><span class="nw">2015</span></div>
+            <div class="number-label">建築藝術研究所碩士</div>
+            <p><span class="nw">國立臺南藝術大學</span>，論文研究<span class="nw">騎樓印象</span>。</p>
+          </article>
+          <article class="number-card rise">
+            <div class="number-value"><span class="nw">2014</span></div>
+            <div class="number-label"><span class="nw">365合日旅所</span>啟程</div>
+            <p><span class="nw">合日行</span>設立，把老屋做成公共交流空間。</p>
+          </article>
+          <article class="number-card rise">
+            <div class="number-value"><span data-count="24">24</span><span> 件</span></div>
+            <div class="number-label">官網公開作品</div>
+            <p>住宅、餐飲、商業與老屋改造，持續累積。</p>
+          </article>
+          <article class="number-card rise">
+            <div class="number-value"><span data-count="95">95</span><span>%</span></div>
+            <div class="number-label">保留老屋建築本體</div>
+            <p><span class="nw">365合日旅所</span>自述的改造原則。</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="about" aria-labelledby="aboutTitle">
+      <div class="container about-grid grid">
+        <div class="about-side rise">
+          <figure class="about-photo img-shell">
+            <img src="images/craft365-b.webp" alt="365合日旅所淡綠色鐵花窗與樓梯細節" width="980" height="652" loading="lazy">
+            <figcaption>鐵花窗・舊材新用</figcaption>
+          </figure>
+          <blockquote class="quote">
+            <p>「建築是一種表達自我認定的方式，在自我省思與反芻後融合所學，在空間中的每一細節上埋下伏筆。」</p>
+            <cite>— <span class="nw">365合日旅所</span>〈老師傅的工藝魂〉引述</cite>
+          </blockquote>
+          <figure class="about-duo img-shell">
+            <img src="images/huang-365-duo.webp" alt="黃兆臣（右）與夥伴於365合日旅所合照" width="1000" height="667" loading="lazy">
+            <figcaption><span class="nw">黃兆臣（右）</span>與夥伴於<span class="nw">365合日旅所</span></figcaption>
+          </figure>
+        </div>
+        <div class="rise">
+          <p class="eyebrow">學經歷</p>
+          <h2 id="aboutTitle" data-no-orphan>從騎樓走進老屋，再把生活做成空間</h2>
+          <p class="lead"><span class="nw">黃兆臣</span>以原名<span class="nw">黃一恭</span>完成學位與早期實踐。他關心的不是把房子裝飾得更滿，而是人走進來之後，如何停留、相遇，並留下溫度。</p>
+          <div class="credential-list">
+            <article class="credential">
+              <p class="meta"><span class="nw">2015 年</span>・碩士論文</p>
+              <h3><span class="nw">國立臺南藝術大學</span>建築藝術研究所</h3>
+              <p>論文《生活場域─「<span class="nw">騎樓印象</span>」之轉置與重現》，指導老師<span class="nw">汪文琦</span>。研究從日常街道出發，思考半戶外空間如何承載生活與關係。</p>
+            </article>
+            <article class="credential">
+              <p class="meta"><span class="nw">2014 年</span>・創辦與經營</p>
+              <h3><span class="nw">365合日旅所</span>創辦人／老闆</h3>
+              <p><span class="nw">合日行</span>負責人，登記於<span class="nw">臺南市中西區</span><span class="nw">西門路2段365巷5號2樓</span>。他把二樓留作公共空間，讓旅人自由使用與交流。</p>
+            </article>
+            <article class="credential">
+              <p class="meta">設計與製造</p>
+              <h3><span class="nw">一一空間製造所</span>主理人</h3>
+              <p>官網標語是「設計同時製造」。作品涵蓋老屋改造、住宅、餐飲與商業空間，讓設計不只停在圖面，也走進材料與施工現場。</p>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="dark-section" id="expertise" aria-labelledby="expertiseTitle">
+      <div class="container">
+        <div class="section-head rise">
+          <p class="eyebrow">專長</p>
+          <h2 id="expertiseTitle" data-no-orphan>舊材料、光線與人，彼此重新相認</h2>
+          <p class="lead">他的作品常在新與舊之間找位置：保留痕跡，卻不把空間做成標本；加入當代機能，也讓地方記憶繼續被使用。</p>
+        </div>
+        <div class="expertise-grid grid">
+          <article class="expertise-card rise" data-spotlight>
+            <figure class="img-shell"><img src="images/shanki.webp" alt="山記魚仔店裸露水泥牆、木窗與鮮橘筷子" width="1000" height="667" loading="lazy"></figure>
+            <div class="card-body">
+              <span class="tag">老屋與小吃店</span>
+              <h3><span class="nw">山記魚仔店</span></h3>
+              <p>裸露水泥、深色木質與木窗光線，讓新舊世代的小吃店在同一張桌上相遇。</p>
+            </div>
+          </article>
+          <article class="expertise-card rise" data-spotlight>
+            <figure class="img-shell"><img src="images/pinoco.webp" alt="PINOCO 木質吧檯、綠色絨面高腳椅與暖色燈光" width="1000" height="667" loading="lazy"></figure>
+            <div class="card-body">
+              <span class="tag">餐飲商業空間</span>
+              <h3>PINOCO TEA ROOM &amp; BAR</h3>
+              <p>日本喫茶文化遇上台式<span class="nw">泡沫紅茶</span>，木質、飽和暖色與復古馬賽克磚交錯成熟悉又新鮮的城市角落。</p>
+            </div>
+          </article>
+          <article class="expertise-card rise" data-spotlight>
+            <figure class="img-shell"><img src="images/yijing.webp" alt="壹井 bar 白色紗簾、長桌與吧檯" width="1000" height="667" loading="lazy"></figure>
+            <div class="card-body">
+              <span class="tag">品牌氛圍</span>
+              <h3><span class="nw">壹井 bar</span></h3>
+              <p>以白色打底，讓紗簾、人物與燈下的那一杯成為焦點，空間退後，關係向前。</p>
+            </div>
+          </article>
+          <article class="expertise-card rise" data-spotlight>
+            <figure class="img-shell"><img src="images/strike.webp" alt="strike studio 老扶梯、台式花磚與貫穿空間的燈管" width="1000" height="667" loading="lazy"></figure>
+            <div class="card-body">
+              <span class="tag">設計兼製造</span>
+              <h3>strike studio</h3>
+              <p>保留老扶梯結構，加入穿透性的台式花磚，以燈管貫穿，讓辦公空間簡潔而流暢。</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="story" aria-labelledby="storyTitle">
+      <div class="container">
+        <div class="section-head rise">
+          <p class="eyebrow">生活事蹟</p>
+          <h2 id="storyTitle">一間旅所，<br>長出一種做<span class="nw">空間</span>的方法</h2>
+          <p class="lead">從創辦旅所、完成論文，到作品被媒體與官網持續記錄，<span class="nw">黃兆臣</span>的路徑始終圍繞同一件事：讓空間與人對話。</p>
+        </div>
+        <div class="timeline">
+          <article class="timeline-item rise">
+            <figure class="timeline-media img-shell">
+              <img src="images/hostel365.webp" alt="365合日旅所木窗、榻榻米公共空間與吉他" width="1000" height="667" loading="lazy">
+              <figcaption><span class="nw">365合日旅所</span>公共空間</figcaption>
+            </figure>
+            <div class="timeline-copy">
+              <p class="timeline-date"><span class="nw">2014 年</span></p>
+              <h3>把二樓留給旅人相遇</h3>
+              <p><span class="nw">合日行</span>於<span class="nw">2014 年 10 月 20 日</span>設立，<span class="nw">365合日旅所</span>把公共空間放在營業額之前；長廊刻意留白，讓住客經過光與景的轉換，再走進房間。</p>
+            </div>
+          </article>
+          <article class="timeline-item rise">
+            <figure class="timeline-media img-shell">
+              <img src="images/craft365-a.webp" alt="老師傅雙手修復舊鐵花窗的施工特寫" width="980" height="651" loading="lazy">
+              <figcaption>舊鐵件・親手修復</figcaption>
+            </figure>
+            <div class="timeline-copy">
+              <p class="timeline-date"><span class="nw">2015 年</span></p>
+              <h3>論文完成，老屋故事被看見</h3>
+              <p>以原名<span class="nw">黃一恭</span>完成《生活場域─「<span class="nw">騎樓印象</span>」之轉置與重現》；同年<span class="nw">風傳媒</span>報導<span class="nw">365合日旅所</span>。老屋保留 <span class="nw">95%</span> 本體，鐵花窗再做成扶手、隔間門與展示架。</p>
+            </div>
+          </article>
+          <article class="timeline-item rise">
+            <figure class="timeline-media img-shell">
+              <img src="images/zaoka.webp" alt="小北家灶咖老屋樓梯、植物與光影" width="1000" height="667" loading="lazy">
+              <figcaption><span class="nw">小北家灶咖 ZAOKA</span></figcaption>
+            </figure>
+            <div class="timeline-copy">
+              <p class="timeline-date"><span class="nw">2017 年</span></p>
+              <h3>空間溫度，成為媒體主題</h3>
+              <p>Roomie／GQ 授權內容記錄<span class="nw">365合日旅所</span>。他希望人離開空間後，不覺得溫度流失；小聚、出遊與主動開啟話題，讓不同旅人的生活圈彼此串連。</p>
+            </div>
+          </article>
+          <article class="timeline-item rise">
+            <figure class="timeline-media img-shell">
+              <img src="images/zhichi.webp" alt="咫尺角落磚牆、長虹玻璃與燈箱招牌" width="1000" height="667" loading="lazy">
+              <figcaption><span class="nw">咫尺角落</span></figcaption>
+            </figure>
+            <div class="timeline-copy">
+              <p class="timeline-date"><span class="nw">2018 年</span></p>
+              <h3>從旅所出發，持續對話</h3>
+              <p><span class="nw">太報</span>再次記錄這段老屋與旅人的故事。對<span class="nw">黃兆臣</span>而言，設計不是把答案一次說完，而是替人與地方留一個能繼續說話的位置。</p>
+            </div>
+          </article>
+          <article class="timeline-item rise">
+            <figure class="timeline-media img-shell">
+              <img src="images/bear.webp" alt="肉慾熊黑色空間、破壞牆面痕跡與慾罷不能字樣" width="1000" height="667" loading="lazy">
+              <figcaption><span class="nw">肉慾熊</span></figcaption>
+            </figure>
+            <div class="timeline-copy">
+              <p class="timeline-date">官網作品</p>
+              <h3>設計同時製造，作品累積到 <span class="nw">24 件</span></h3>
+              <p><span class="nw">一一空間製造所</span>官網公開 <span class="nw">24 件</span>作品，從咖啡、茶室、拉麵、酒吧到住宅與自地自建；親手破壞牆面、保留老扶梯、再利用鐵花窗，都是製造留下的證據。</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="media-section" id="media" aria-labelledby="mediaTitle">
+      <div class="container">
+        <div class="section-head rise">
+          <p class="eyebrow">媒體牆</p>
+          <h2 id="mediaTitle" data-no-orphan>老屋與旅人的故事，被三次記錄</h2>
+          <p class="lead">三則公開報導橫跨 <span class="nw">2015 年</span>到 <span class="nw">2018 年</span>，看見的不只是一間旅所，也是一位設計師如何把公共空間、工藝與人情放進同一棟老房子。</p>
+        </div>
+        <div class="media-grid grid">
+          <article class="media-card rise">
+            <figure class="img-shell"><img src="images/douz.webp" alt="逗之 apt.DouZ 燈具、植物與玻璃光影" width="1000" height="667" loading="lazy"></figure>
+            <div class="card-body">
+              <p class="media-meta"><span><span class="nw">風傳媒</span></span><span><span class="nw">2015 年 1 月 10 日</span></span></p>
+              <h3>把老屋留給旅人對話</h3>
+              <p>早期報導記錄<span class="nw">365合日旅所</span>與空間主人的想法，讓老屋不只是住宿，也成為交流場域。</p>
+              <a class="text-link" href="https://www.storm.mg/article/39657" target="_blank" rel="noopener">閱讀報導</a>
+            </div>
+          </article>
+          <article class="media-card rise">
+            <figure class="img-shell"><img src="images/mozaiku.webp" alt="Bar Mozaiku 夜色騎樓、燈光與戶外座位" width="1000" height="667" loading="lazy"></figure>
+            <div class="card-body">
+              <p class="media-meta"><span>Roomie／GQ</span><span><span class="nw">2017 年 7 月 23 日</span></span></p>
+              <h3>離開之後，溫度還在</h3>
+              <p>授權內容延續旅所故事，聚焦公共空間、旅人交流，以及空間如何留下人的痕跡。</p>
+              <a class="text-link" href="https://linhnga.net/posts/77979" target="_blank" rel="noopener">閱讀報導</a>
+            </div>
+          </article>
+          <article class="media-card rise">
+            <figure class="img-shell"><img src="images/qimen.webp" alt="岐門 KEY MEM CAFFé 深褐木質、圓弧窗與暖調燈光" width="1000" height="667" loading="lazy"></figure>
+            <div class="card-body">
+              <p class="media-meta"><span><span class="nw">太報</span></span><span><span class="nw">2018 年 6 月 27 日</span></span></p>
+              <h3>小隱於林，大隱於市</h3>
+              <p><span class="nw">太報</span>再次走進<span class="nw">365合日旅所</span>，記錄台式洋樓、日系色彩、木頭金屬與自然光交織的城市停留。</p>
+              <a class="text-link" href="https://www.taisounds.com/news/content/132/42144" target="_blank" rel="noopener">閱讀報導</a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="works" aria-labelledby="worksTitle">
+      <div class="container">
+        <div class="section-head rise">
+          <p class="eyebrow">作品牆</p>
+          <h2 id="worksTitle">每一件作品，<br>都是一次<span class="nw">關係</span>的安排</h2>
+          <p class="lead">官網公開 <span class="nw">24 件</span>作品；這一牆先選 <span class="nw">11 件</span>，從店面門面、餐飲吧檯到住宅日常，看<span class="nw">一一空間製造所</span>如何處理材料、光線與人的位置。</p>
+        </div>
+        <div class="works-tools rise">
+          <div class="filter-group" role="group" aria-label="作品分類篩選">
+            <button class="filter-button" type="button" data-filter="all" aria-pressed="true">全部作品</button>
+            <button class="filter-button" type="button" data-filter="commercial" aria-pressed="false">餐飲商業</button>
+            <button class="filter-button" type="button" data-filter="home" aria-pressed="false">住宅空間</button>
+            <button class="filter-button" type="button" data-filter="old" aria-pressed="false">老屋改造</button>
+          </div>
+          <p class="works-count" id="worksCount" aria-live="polite">目前顯示 11 件</p>
+        </div>
+        <div class="works-grid grid" id="worksGrid">
+          <article class="work-card rise" data-category="commercial">
+            <figure class="img-shell"><img src="images/parlare.webp" alt="PARLARE COFFEE 深色木質門面與金屬玻璃門" width="1000" height="667" loading="lazy"></figure>
+            <div class="card-body"><span class="tag">餐飲商業</span><h3>PARLARE COFFEE</h3><p>深色木質包覆街面，圓弧牆面把入口收成一個安靜而明確的停頓。</p></div>
+          </article>
+          <article class="work-card rise" data-category="commercial old">
+            <figure class="img-shell"><img src="images/mori.webp" alt="森一男拉麵原木柱、松樹與招牌" width="1000" height="667" loading="lazy"></figure>
+            <div class="card-body"><span class="tag">餐飲商業</span><h3><span class="nw">森一男拉麵</span></h3><p>原木、松樹與石材招牌站在街邊，讓店面先以自然材料與路人打招呼。</p></div>
+          </article>
+          <article class="work-card rise" data-category="commercial old">
+            <figure class="img-shell"><img src="images/iris.webp" alt="鳶尾花與壹井長吧檯、磨石子地面與老屋樑柱" width="1000" height="667" loading="lazy"></figure>
+            <div class="card-body"><span class="tag">老屋改造</span><h3><span class="nw">鳶尾花與壹井</span></h3><p>長吧檯穿過老屋樑柱與磨石子地面，新的使用方式與舊結構並排存在。</p></div>
+          </article>
+          <article class="work-card rise" data-category="commercial">
+            <figure class="img-shell"><img src="images/shabu.webp" alt="我說了涮深色餐桌與紙燈籠光線" width="1000" height="667" loading="lazy"></figure>
+            <div class="card-body"><span class="tag">餐飲商業</span><h3><span class="nw">我說了涮</span></h3><p>深色牆面收住視線，紙燈籠把光放回餐桌，讓用餐成為安靜的儀式。</p></div>
+          </article>
+          <article class="work-card rise" data-category="home">
+            <figure class="img-shell"><img src="images/kun.webp" alt="鯤宅自地自建混凝土圍牆、斜屋頂與藍天" width="1000" height="667" loading="lazy"></figure>
+            <div class="card-body"><span class="tag">住宅空間</span><h3><span class="nw">鯤宅－自地自建</span></h3><p>混凝土圍牆、斜屋頂與庭院石景，讓建築在天空與土地之間取得姿態。</p></div>
+          </article>
+          <article class="work-card rise" data-category="commercial">
+            <figure class="img-shell"><img src="images/wakey.webp" alt="Wakey Wakey Cafe 紫色牆面、拱形壁龕與服飾陳列" width="1000" height="667" loading="lazy"></figure>
+            <div class="card-body"><span class="tag">商業空間</span><h3>Wakey Wakey Cafe</h3><p>紫色牆面與拱形壁龕建立強烈識別，陳列被收進一格一格的舞台。</p></div>
+          </article>
+          <article class="work-card rise" data-category="home">
+            <figure class="img-shell"><img src="images/fuli.webp" alt="富立和築木質櫃體、綠色主牆與編織吊燈" width="1000" height="667" loading="lazy"></figure>
+            <div class="card-body"><span class="tag">住宅空間</span><h3><span class="nw">富立和築</span></h3><p>自然材質、柔和色調與編織吊燈，把客餐廳做成能長時間停留的生活場景。</p></div>
+          </article>
+          <article class="work-card rise" data-category="commercial">
+            <figure class="img-shell"><img src="images/rai.webp" alt="3RAI 橘色霓虹招牌、木質牆面與洞洞板陳列" width="1000" height="667" loading="lazy"></figure>
+            <div class="card-body"><span class="tag">商業空間</span><h3>3RAI</h3><p>霓虹光、木質與洞洞板形成直接有力的品牌現場，陳列本身就是空間表情。</p></div>
+          </article>
+          <article class="work-card rise" data-category="commercial old">
+            <figure class="img-shell"><img src="images/dong.webp" alt="咚窩蕊夜晚招牌、紅色布簾與老屋巷口" width="1000" height="667" loading="lazy"></figure>
+            <div class="card-body"><span class="tag">老屋改造</span><h3><span class="nw">咚窩蕊</span></h3><p>夜色裡的招牌與布簾站在巷口，保留老屋的窄與深，也把人往裡面引。</p></div>
+          </article>
+          <article class="work-card rise" data-category="home">
+            <figure class="img-shell"><img src="images/liao.webp" alt="廖宅深色臥室、木質床頭與兩側壁燈" width="1000" height="667" loading="lazy"></figure>
+            <div class="card-body"><span class="tag">住宅空間</span><h3><span class="nw">廖宅</span></h3><p>深色牆面與兩盞壁燈收住光線，讓臥室回到休息本身的安靜。</p></div>
+          </article>
+          <article class="work-card rise" data-category="commercial old">
+            <figure class="img-shell"><img src="images/guilan.webp" alt="桂蘭老屋挑高天井、拱門、長桌與植物" width="1000" height="667" loading="lazy"></figure>
+            <div class="card-body"><span class="tag">老屋改造</span><h3><span class="nw">桂蘭</span></h3><p>窄縮入口與挑高天井形成穿梭感，拱門、磨石子與植物讓老屋重新呼吸。</p></div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="contact" id="contact" aria-labelledby="contactTitle">
+      <div class="container contact-grid grid">
+        <figure class="contact-photo img-shell rise">
+          <img src="images/lingbo.webp" alt="凌波揚住宅木質櫃體、清水模牆與客廳光線" width="1000" height="667" loading="lazy">
+        </figure>
+        <div class="rise">
+          <p class="eyebrow">聯絡與連結</p>
+          <h2 id="contactTitle" data-no-orphan>想讓空間開始說話，先從一次對話開始</h2>
+          <p class="lead">老屋改造、住宅、餐飲與商業空間，或想認識<span class="nw">一一空間製造所</span>的作品與方法，都可以從官網、電話、信箱與 Instagram 聯絡。</p>
+          <div class="contact-list">
+            <a class="contact-link" href="tel:+886901494444"><strong>電話 0901-494-444</strong><span>立即撥打</span></a>
+            <a class="contact-link" href="mailto:one.designmanufacturer@gmail.com"><strong class="email">one.designmanufacturer@gmail.com</strong><span>寄信聯絡</span></a>
+            <a class="contact-link" href="https://www.one-designmfr.com/" target="_blank" rel="noopener"><strong><span class="nw">一一空間製造所</span>官網</strong><span>前往官網</span></a>
+            <a class="contact-link" href="https://www.instagram.com/one_design.mfr/" target="_blank" rel="noopener"><strong>Instagram @one_design.mfr</strong><span>查看動態</span></a>
+          </div>
+          <a class="btn btn-primary pulse-button" href="https://www.one-designmfr.com/blank-4" target="_blank" rel="noopener">看官網全部作品</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>本網頁由 Muse AI 製作</p>
+      <p>出品人 <a href="https://www.bymyway.com/" target="_blank" rel="noopener">大樹教練</a></p>
+      <p>友善連結 <a href="https://event.bymyway.com/curated/rongtree/" target="_blank" rel="noopener">榮樹下</a></p>
+      <p><a href="https://event.bymyway.com/curated/skyteam/" target="_blank" rel="noopener">顧問師天團・人才軍火庫</a></p>
+    </div>
+  </footer>
+
+  <nav class="dot-nav" aria-label="段落導覽">
+    <a href="#top" data-label="開場" aria-label="前往開場"></a>
+    <a href="#numbers" data-label="重點數字" aria-label="前往重點數字"></a>
+    <a href="#about" data-label="學經歷" aria-label="前往學經歷"></a>
+    <a href="#expertise" data-label="專長" aria-label="前往專長"></a>
+    <a href="#story" data-label="生活事蹟" aria-label="前往生活事蹟"></a>
+    <a href="#media" data-label="媒體牆" aria-label="前往媒體牆"></a>
+    <a href="#works" data-label="作品牆" aria-label="前往作品牆"></a>
+    <a href="#contact" data-label="聯絡" aria-label="前往聯絡"></a>
+  </nav>
+  <button class="back-top" id="backTop" type="button" aria-label="回到頁首">↑</button>
+
+  <script>
+    (function(){
+      "use strict";
+      var reduced = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+
+      document.querySelectorAll("[data-no-orphan]").forEach(function(el){
+        var text = el.textContent.trim();
+        if(text.length > 7 && el.children.length === 0){
+          el.innerHTML = text.slice(0,-4) + '<span class="nw">' + text.slice(-4) + '</span>';
+        }
+      });
+
+      document.querySelectorAll(".img-shell img").forEach(function(img){
+        function markLoaded(){ img.classList.add("loaded"); }
+        if(img.complete && img.naturalWidth > 0){ markLoaded(); }
+        else{
+          img.addEventListener("load", markLoaded, {once:true});
+          img.addEventListener("error", markLoaded, {once:true});
+        }
+      });
+
+      var menuButton = document.getElementById("menuButton");
+      var mainNav = document.getElementById("mainNav");
+      menuButton.addEventListener("click", function(){
+        var open = mainNav.classList.toggle("open");
+        menuButton.setAttribute("aria-expanded", String(open));
+        menuButton.setAttribute("aria-label", open ? "關閉選單" : "開啟選單");
+        menuButton.textContent = open ? "×" : "☰";
+      });
+      mainNav.querySelectorAll("a").forEach(function(link){
+        link.addEventListener("click", function(){
+          mainNav.classList.remove("open");
+          menuButton.setAttribute("aria-expanded","false");
+          menuButton.setAttribute("aria-label","開啟選單");
+          menuButton.textContent = "☰";
+        });
+      });
+
+      var equationText = {
+        plus:"一加一，是人與人、舊與新彼此靠近，空間開始說話。",
+        multiply:"一乘一，是設計與製造彼此放大，讓想法真正落到材料與現場。",
+        equal:"一等於一，是對象之間取得平衡，空間成為一種溝通。"
+      };
+      var equationOutput = document.getElementById("equationOutput");
+      document.querySelectorAll("[data-equation]").forEach(function(button){
+        button.addEventListener("click", function(){
+          document.querySelectorAll("[data-equation]").forEach(function(item){
+            item.setAttribute("aria-pressed", String(item === button));
+          });
+          equationOutput.textContent = equationText[button.dataset.equation];
+        });
+      });
+
+      function revealInView(){
+        document.querySelectorAll(".rise:not(.shown)").forEach(function(el){
+          var rect = el.getBoundingClientRect();
+          if(rect.top < window.innerHeight * 0.94 && rect.bottom > 0){
+            el.classList.add("shown");
+          }
+        });
+      }
+      if("IntersectionObserver" in window && !reduced){
+        var revealObserver = new IntersectionObserver(function(entries){
+          entries.forEach(function(entry){
+            if(entry.isIntersecting){
+              entry.target.classList.add("shown");
+              revealObserver.unobserve(entry.target);
+            }
+          });
+        }, {threshold:.12, rootMargin:"0px 0px -6% 0px"});
+        document.querySelectorAll(".rise").forEach(function(el){ revealObserver.observe(el); });
+      }else{
+        document.querySelectorAll(".rise").forEach(function(el){ el.classList.add("shown"); });
+      }
+      document.addEventListener("DOMContentLoaded", revealInView);
+      window.addEventListener("load", function(){ setTimeout(revealInView,400); });
+      window.addEventListener("hashchange", function(){
+        setTimeout(revealInView,650);
+        setTimeout(revealInView,1300);
+      });
+      revealInView();
+
+      function animateCount(el){
+        var target = Number(el.dataset.count || 0);
+        if(reduced || !target){ el.textContent = String(target); return; }
+        var start = null;
+        function step(now){
+          if(!start) start = now;
+          var progress = Math.min((now - start) / 1300, 1);
+          var eased = 1 - Math.pow(1 - progress, 3);
+          el.textContent = String(Math.round(target * eased));
+          if(progress < 1) requestAnimationFrame(step);
+        }
+        requestAnimationFrame(step);
+      }
+      if("IntersectionObserver" in window){
+        var countObserver = new IntersectionObserver(function(entries){
+          entries.forEach(function(entry){
+            if(entry.isIntersecting){
+              animateCount(entry.target);
+              countObserver.unobserve(entry.target);
+            }
+          });
+        }, {threshold:.55});
+        document.querySelectorAll("[data-count]").forEach(function(el){ countObserver.observe(el); });
+      }
+
+      document.querySelectorAll("[data-spotlight]").forEach(function(card){
+        card.addEventListener("pointermove", function(event){
+          var rect = card.getBoundingClientRect();
+          card.style.setProperty("--mx", ((event.clientX - rect.left) / rect.width * 100) + "%");
+          card.style.setProperty("--my", ((event.clientY - rect.top) / rect.height * 100) + "%");
+        });
+      });
+
+      var filterButtons = document.querySelectorAll("[data-filter]");
+      var workCards = document.querySelectorAll(".work-card");
+      var worksCount = document.getElementById("worksCount");
+      filterButtons.forEach(function(button){
+        button.addEventListener("click", function(){
+          var filter = button.dataset.filter;
+          var visible = 0;
+          filterButtons.forEach(function(item){
+            item.setAttribute("aria-pressed", String(item === button));
+          });
+          workCards.forEach(function(card){
+            var show = filter === "all" || card.dataset.category.split(" ").indexOf(filter) !== -1;
+            card.hidden = !show;
+            if(show){
+              visible += 1;
+              card.classList.add("shown");
+            }
+          });
+          worksCount.textContent = "目前顯示 " + visible + " 件";
+        });
+      });
+
+      var sections = ["top","numbers","about","expertise","story","media","works","contact"].map(function(id){
+        return document.getElementById(id);
+      }).filter(Boolean);
+      var dots = document.querySelectorAll(".dot-nav a");
+      if("IntersectionObserver" in window){
+        var sectionObserver = new IntersectionObserver(function(entries){
+          entries.forEach(function(entry){
+            if(entry.isIntersecting){
+              dots.forEach(function(dot){
+                dot.classList.toggle("active", dot.getAttribute("href") === "#" + entry.target.id);
+              });
+            }
+          });
+        }, {rootMargin:"-38% 0px -52% 0px"});
+        sections.forEach(function(section){ sectionObserver.observe(section); });
+      }
+
+      var backTop = document.getElementById("backTop");
+      function onScroll(){
+        backTop.classList.toggle("visible", window.scrollY > 900);
+      }
+      window.addEventListener("scroll", onScroll, {passive:true});
+      onScroll();
+      backTop.addEventListener("click", function(){
+        window.scrollTo({top:0, behavior:reduced ? "auto" : "smooth"});
+      });
+
+      var canvas = document.getElementById("arcadeCanvas");
+      if(canvas && canvas.getContext){
+        var ctx = canvas.getContext("2d");
+        var width = 0, height = 0, raf = 0, startTime = performance.now();
+        function resizeCanvas(){
+          var ratio = Math.min(window.devicePixelRatio || 1, 2);
+          width = canvas.clientWidth;
+          height = canvas.clientHeight;
+          canvas.width = Math.max(1, Math.floor(width * ratio));
+          canvas.height = Math.max(1, Math.floor(height * ratio));
+          ctx.setTransform(ratio,0,0,ratio,0,0);
+        }
+        function drawArcade(now){
+          var t = reduced ? 0 : (now - startTime) / 1000;
+          ctx.clearRect(0,0,width,height);
+          ctx.lineWidth = 1;
+          for(var i=0;i<7;i++){
+            var x = width * (0.08 + i * 0.145);
+            var archW = Math.min(190, width * 0.16);
+            var archH = height * (0.52 + Math.sin(t * .45 + i) * .018);
+            var y = height * 0.96;
+            ctx.strokeStyle = "rgba(213,161,95," + (0.10 + i * 0.018) + ")";
+            ctx.beginPath();
+            ctx.moveTo(x,y);
+            ctx.lineTo(x,y-archH+archW/2);
+            ctx.arc(x+archW/2,y-archH+archW/2,archW/2,Math.PI,0);
+            ctx.lineTo(x+archW,y);
+            ctx.stroke();
+          }
+          for(var j=0;j<42;j++){
+            var px = (j * 173 + Math.sin(t*.7+j)*18) % Math.max(width,1);
+            var py = (j * 97 + Math.cos(t*.55+j)*14) % Math.max(height,1);
+            ctx.fillStyle = "rgba(255,217,168,.28)";
+            ctx.beginPath();
+            ctx.arc(px,py,j%5===0?2:1.2,0,Math.PI*2);
+            ctx.fill();
+          }
+          if(!reduced) raf = requestAnimationFrame(drawArcade);
+        }
+        resizeCanvas();
+        drawArcade(performance.now());
+        window.addEventListener("resize", function(){
+          cancelAnimationFrame(raf);
+          resizeCanvas();
+          drawArcade(performance.now());
+        }, {passive:true});
+      }
+    })();
+  </script>
+<script>
+  /* 附錄一不斷詞程式（Segmenter 段已移除） */
+(function () {
+  var PAT = /\d{4}\/\d{1,2}(?:\/\d{1,2})?|(?:全球|全台|全國|亞洲|亞太)?第\s?\d+\s?(?:名|屆|期|位|次|梯)|(?:\d+\s?(?:金|銀|銅|佳作|優選|入選)\s?){2,}|\d[\d,.]*\s?(?:年代|年|月|日|位|名|家|張|間|屆|號|歲|萬|億|元|分鐘|小時|天|週|%|％|公里|公尺|個|項|場|次|人|件|本|部|座|所|期|堂|梯|席|樓|段|巷|弄)|[（(][^（）()]{1,12}[）)]|《[^《》]{1,16}》|「[^「」]{1,10}」|[A-Za-z][A-Za-z0-9.&'’\-]*(?:\s[A-Za-z0-9][A-Za-z0-9.&'’\-]*){0,3}/g;
+  var SKIP = 'script,style,noscript,textarea,input,select,code,pre,.nw,[data-no-nw]';
+  function wrapText(node) {
+    var t = node.nodeValue; PAT.lastIndex = 0; if (!PAT.test(t)) return; PAT.lastIndex = 0;
+    var f = document.createDocumentFragment(), last = 0, m;
+    while ((m = PAT.exec(t))) {
+      if (m[0].length < 2) continue;
+      f.appendChild(document.createTextNode(t.slice(last, m.index)));
+      var s = document.createElement('span'); s.className = 'nw'; s.textContent = m[0]; f.appendChild(s);
+      last = m.index + m[0].length;
+    }
+    f.appendChild(document.createTextNode(t.slice(last)));
+    node.parentNode.replaceChild(f, node);
+  }
+  var root = document.querySelector('main') || document.body;
+  root.querySelectorAll('*').forEach(function (el) {
+    if (el.closest(SKIP) || !/flex|grid/.test(getComputedStyle(el).display)) return;
+    [].slice.call(el.childNodes).forEach(function (c) {
+      if (c.nodeType === 3 && c.nodeValue.trim()) { var w0 = document.createElement('span'); c.parentNode.replaceChild(w0, c); w0.appendChild(c); }
+    });
+  });
+  var list = [], w = document.createTreeWalker(root, NodeFilter.SHOW_TEXT), n;
+  while ((n = w.nextNode())) if (n.nodeValue.trim() && !n.parentElement.closest(SKIP)) list.push(n);
+  list.forEach(wrapText);
+  root.querySelectorAll('p,li,h1,h2,h3,h4,figcaption,dd,blockquote').forEach(function (el) {
+    if (el.closest(SKIP) || el.textContent.trim().length < 10) return;
+    var tw = document.createTreeWalker(el, NodeFilter.SHOW_TEXT), lastNode = null, x;
+    while ((x = tw.nextNode())) if (x.nodeValue.trim() && !x.parentElement.closest('.nw')) lastNode = x;
+    if (!lastNode) return;
+    var v = lastNode.nodeValue.replace(/\s+$/, ''), k = /[，。、；：！？」』）]$/.test(v) ? 5 : 4;
+    if (v.length <= k) return;
+    var s = document.createElement('span'); s.className = 'nw'; s.textContent = v.slice(-k);
+    lastNode.nodeValue = v.slice(0, -k); lastNode.parentNode.insertBefore(s, lastNode.nextSibling);
+  });
+  })();
+</script>
+<script>
+/* 不斷詞補救（2026-12-06 終驗修版）：附錄一小程式會把英文片語包進 .nw（nowrap）；
+   片語寬於容器時，Chrome 不換行、超出部分會被 .media-card 的 overflow:hidden 裁掉
+   （台北時報標題「Doctor's indie band make」的 make 尾端就是這樣不見的）。
+   本段在附錄一之後執行：量到 .nw 超出父層內容寬時，純英文拆掉 span 讓單字正常換行，
+   含中文的改放行內換行（white-space normal + overflow-wrap anywhere，只在溢出時斷）。
+   附錄一原文未動。 */
+(function () {
+  var CJK = /[一-鿿]/;
+  function fixNw() {
+    document.querySelectorAll('span.nw').forEach(function (sp) {
+      var par = sp.parentElement;
+      if (!par) return;
+      var pr = par.getBoundingClientRect();
+      var pcs = getComputedStyle(par);
+      var contentW = pr.width - parseFloat(pcs.paddingLeft) - parseFloat(pcs.paddingRight);
+      if (sp.getBoundingClientRect().width <= contentW + 1) return;
+      if (CJK.test(sp.textContent)) {
+        sp.style.whiteSpace = 'normal';
+        sp.style.overflowWrap = 'anywhere';
+      } else {
+        sp.replaceWith(document.createTextNode(sp.textContent));
+      }
+    });
+  }
+  window.addEventListener('load', function () { fixNw(); if (document.fonts && document.fonts.ready) document.fonts.ready.then(fixNw); });
+  var rt;
+  window.addEventListener('resize', function () { clearTimeout(rt); rt = setTimeout(fixNw, 300); });
+})();
+</script>
+
+
+  <script>
+  /* 詞組不斷行：以詞庫把段落切成短詞組，標點黏在前一詞組，避免行首標點與雙字詞被切開。 */
+  (function(){
+    var WORDS = [
+      '把公共空間','放在營業額之前','做空間','一次關係','落在同一條路上','一一空間製造所','國立臺南藝術大學','建築藝術研究所','365合日旅所','山記魚仔店','小北家灶咖','泡沫紅茶','設計同時製造','公共交流空間','公共空間','老屋改造','商業空間','餐飲商業','住宅空間','騎樓印象','生活場域','臺南市中西區','西門路','合日行','黃兆臣','黃一恭','汪文琦','風傳媒','太報','玻璃屋','鐵花窗','肉慾熊','桂蘭',
+      '空間','製造','設計','老屋','旅人','旅所','關係','記憶','材料','光線','住宅','餐飲','建築','藝術','研究','論文','騎樓','印象','生活','場域','轉置','重現','指導','老師','創辦','經營','負責人','登記','臺南','溫度','停留','相遇','裝飾','實踐','學位','早期','關心','房子','走進','之後','如何','留下','作品','媒體','官網','記錄','故事','地方','城市','對話','公共','交流','使用','自由','二樓','長廊','刻意','留白','住客','經過','轉換','房間','本體','保留','拆除','隔間','新增','磚牆','透光','材質','改善','採光','扶手','展示架','磨石子','桌面','植物','手繪','小聚','出遊','主動','開啟','話題','串連','不同','生活圈','工藝','老師傅','姨丈','鐵工','工程','期間','操刀','舊鐵捲門','再利用','置物架','玻璃門','把手','吸菸區','椅子','樓梯','護欄',
+      '水泥','木質','木窗','筷子','世代','小吃店','喫茶','文化','台式','日本','飽和','暖色','復古','馬賽克磚','庭院','熟悉','新鮮','角落','白色','打底','紗簾','人物','焦點','退後','向前','老扶梯','結構','穿透性','花磚','燈管','貫穿','辦公','簡潔','流暢','痕跡','標本','當代','機能','繼續','位置','新與舊','之間','材料','光影','黑鐵','軌跡','時間','場景','狂野','細膩','洋樓','日系','色彩','木頭','金屬','綠意','自然光','小隱於林','大隱於市','體驗','符號','奇趣','窄縮','入口','挑高','天井','貓道','穿梭','室內','視外','櫃體','玄關','玻璃屏風','分隔','樂土','清水模','親手','破壞','牆面','銀鐵','冷冽','酷勁','店主','文本','欲罷不能',
+      '門面','吧檯','日常','處理','安排','一次','每一件','作品牆','篩選','目前','顯示','全部','分類','店面','圓弧','安靜','明確','原木','松樹','石材','招牌','街邊','自然','打招呼','長吧檯','樑柱','地面','方式','並排','存在','深色','牆面','視線','紙燈籠','餐桌','用餐','儀式','混凝土','圍牆','斜屋頂','庭院','石景','天空','土地','姿態','紫色','拱形','壁龕','強烈','識別','陳列','舞台','柔和','色調','編織','吊燈','客餐廳','長時間','場景','霓虹','洞洞板','直接','有力','品牌','現場','本身','表情','夜色','布簾','巷口','保留','往裡','臥室','壁燈','收住','休息','安靜',
+      '開始','說話','對話','認識','方法','聯絡','電話','信箱','前往','查看','動態','立即','撥打','寄信','全部作品','重點','數字','研究','開店','製造','落在','同一條','路上','不多','起點','清楚','怎麼','使用','街屋','親手','做成','停留','對話','場所','碩士','啟程','設立','公開','累積','自述','原則','學經歷','專長','生活事蹟','媒體牆','聯絡與連結','代表作品','活躍於','空間與建築設計師','原名','主理人','標語','涵蓋','停在','圖面','走進','施工','現場','表達','自我','認定','省思','反芻','融合','所學','細節','埋下','伏筆','引述','三次','橫跨','看見','不只是','一位','設計師','工藝','人情','放進','同一棟','老房子','早期','報導','想法','住宿','交流場域','授權','內容','延續','聚焦','以及','留下','痕跡','再次','記錄','台式','洋樓','色彩','交織','城市','停留','每一件','關係','安排','先選','從店面','到住宅','如何','位置'
+    ].sort(function(a,b){return b.length-a.length;});
+    function isCJK(ch){return /[\u3400-\u9fff]/.test(ch);}
+    function chunkText(text){
+      var tokens=[], i=0;
+      while(i<text.length){
+        var ch=text[i];
+        if(/\s/.test(ch)){tokens.push(ch);i++;continue;}
+        if(/[，。、；：！？）」』】〉》]/.test(ch)){
+          if(tokens.length)tokens[tokens.length-1]+=ch;else tokens.push(ch);
+          i++;continue;
+        }
+        var latin=text.slice(i).match(/^[A-Za-z0-9][A-Za-z0-9@._+\-]*/);
+        if(latin){tokens.push(latin[0]);i+=latin[0].length;continue;}
+        var matched='';
+        for(var w=0;w<WORDS.length;w++){if(text.startsWith(WORDS[w],i)){matched=WORDS[w];break;}}
+        if(matched){tokens.push(matched);i+=matched.length;continue;}
+        if(isCJK(ch)){
+          var take=1;
+          if(i+1<text.length&&isCJK(text[i+1]))take=2;
+          tokens.push(text.slice(i,i+take));i+=take;continue;
+        }
+        tokens.push(ch);i++;
+      }
+      var chunks=[],cur='',curLen=0;
+      tokens.forEach(function(token){
+        var len=[...token].filter(isCJK).length || Math.ceil(token.length/2);
+        if(cur && curLen+len>5 && !/^\s+$/.test(token)){
+          chunks.push(cur);cur='';curLen=0;
+        }
+        cur+=token;curLen+=len;
+        if(/[，。、；：！？]$/.test(token)&&curLen>=3){chunks.push(cur);cur='';curLen=0;}
+      });
+      if(cur)chunks.push(cur);
+      return chunks;
+    }
+    function wrapNode(node){
+      var text=node.nodeValue;
+      if(!text.trim())return;
+      var frag=document.createDocumentFragment();
+      chunkText(text).forEach(function(chunk){
+        if(!chunk)return;
+        if(/^\s+$/.test(chunk)){frag.appendChild(document.createTextNode(chunk));return;}
+        var span=document.createElement('span');span.className='phrase';span.textContent=chunk;frag.appendChild(span);
+      });
+      node.parentNode.replaceChild(frag,node);
+    }
+    document.querySelectorAll('main p, main h2, main h3, main .number-label, main figcaption').forEach(function(block){
+      if(block.closest('[data-no-nw]')||block.classList.contains('eyebrow')||block.classList.contains('media-meta')||block.classList.contains('timeline-date')||block.classList.contains('hero-kicker')||block.classList.contains('works-count'))return;
+      var nodes=[],walker=document.createTreeWalker(block,NodeFilter.SHOW_TEXT),node;
+      while(node=walker.nextNode()){
+        if(!node.nodeValue.trim())continue;
+        if(node.parentElement.closest('.nw,a,button,script,style'))continue;
+        var lead=node.nodeValue.match(/^[，。、；：！？）」』】〉》]+/);
+        if(lead&&node.previousSibling&&node.previousSibling.nodeType===1){
+          node.previousSibling.textContent+=lead[0];
+          node.nodeValue=node.nodeValue.slice(lead[0].length);
+          if(!node.nodeValue.trim())continue;
+        }
+        nodes.push(node);
+      }
+      nodes.forEach(wrapNode);
+    });
+  })();
+  </script>
+
+</body>
+</html>
